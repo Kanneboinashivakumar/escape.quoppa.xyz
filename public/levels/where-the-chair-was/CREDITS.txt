@@ -8,6 +8,9 @@ recordings, models or textures were used: everything here was made for this room
 My own work, released under CC0:
 https://creativecommons.org/publicdomain/zero/1.0/
 
+If you use this art or sound, please credit Kanneboinashivakumar. This is a friendly request,
+not a condition.
+
 Pictures: 3D renders. Every room, piece of furniture, wallpaper and wood grain was modelled
 in code and rendered with Blender (Cycles), https://www.blender.org
   assets/images/back-stopped.webp
